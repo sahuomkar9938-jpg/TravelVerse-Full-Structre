@@ -1,0 +1,534 @@
+.hero-booking-section {
+  position: relative;
+  min-height: 100vh;
+  padding: 140px 7% 70px;
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop")
+    center/cover no-repeat;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(8, 17, 40, 0.82),
+    rgba(15, 35, 80, 0.72)
+  );
+}
+
+.hero-booking-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+.hero-content {
+  max-width: 760px;
+  margin-bottom: 36px;
+  color: white;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid
+    rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: 72px;
+  line-height: 1.05;
+  margin: 0 0 25px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  max-width: 900px;
+  text-shadow: 0 8px 30px rgba(0, 0, 0, .35);
+}
+
+.hero-content h1 span {
+  color: #60a5fa;
+}
+
+.hero-content p{
+
+font-size:21px;
+
+line-height:1.9;
+
+color:#f1f5f9;
+
+max-width:720px;
+
+margin-bottom:35px;
+
+}
+/* SEARCH BOX */
+.booking-search-box{
+
+background:
+rgba(255,255,255,.96);
+
+border-radius:34px;
+
+padding:35px;
+
+margin-top:40px;
+
+box-shadow:
+
+0 30px 80px
+rgba(0,0,0,.22);
+
+backdrop-filter:blur(25px);
+
+border:1px solid
+rgba(255,255,255,.45);
+
+transition:.35s;
+
+}
+
+.booking-search-box:hover{
+
+transform:translateY(-5px);
+
+}
+
+.booking-tabs {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.tab-btn{
+
+padding:15px 24px;
+
+border-radius:999px;
+
+border:none;
+
+background:#eef5ff;
+
+font-size:15px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.tab-btn:hover{
+
+transform:
+translateY(-3px);
+
+}
+
+.tab-btn.active{
+
+background:
+
+linear-gradient(
+135deg,
+#2563eb,
+#1d4ed8);
+
+color:white;
+
+box-shadow:
+
+0 15px 30px
+rgba(37,99,235,.30);
+
+}
+.tab-btn:hover {
+  background: #e2e8f0;
+}
+
+.tab-btn.active {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+  color: white;
+  box-shadow: 0 14px 28px
+    rgba(37, 99, 235, 0.25);
+}
+
+.booking-form-grid {
+  display: grid;
+  gap: 18px;
+  align-items: end;
+}
+
+.flights-grid {
+  grid-template-columns: repeat(
+    7,
+    minmax(0, 1fr)
+  );
+}
+
+.hotels-grid {
+  grid-template-columns: repeat(
+    6,
+    minmax(0, 1fr)
+  );
+}
+
+.packages-grid {
+  grid-template-columns: repeat(
+    5,
+    minmax(0, 1fr)
+  );
+}
+
+.booking-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.booking-field label{
+
+font-size:13px;
+
+font-weight:800;
+
+color:#2563eb;
+
+letter-spacing:.5px;
+
+text-transform:uppercase;
+
+}
+
+.booking-field input,
+.booking-field select{
+
+height:64px;
+
+border:2px solid #e2e8f0;
+
+border-radius:18px;
+
+padding:0 20px;
+
+font-size:16px;
+
+font-weight:600;
+
+background:white;
+
+transition:.35s;
+
+outline:none;
+
+}
+
+.booking-field input:hover,
+.booking-field select:hover{
+
+border-color:#93c5fd;
+
+}
+
+.booking-field input:focus,
+.booking-field select:focus{
+
+border-color:#2563eb;
+
+box-shadow:
+
+0 0 0 5px
+rgba(37,99,235,.10);
+
+}
+
+.booking-field input:focus,
+.booking-field select:focus {
+  border-color: #2563eb;
+  background: white;
+  box-shadow: 0 0 0 4px
+    rgba(37, 99, 235, 0.08);
+}
+
+.hero-search-btn{
+
+height:64px;
+
+border:none;
+
+border-radius:18px;
+
+background:
+
+linear-gradient(
+135deg,
+#2563eb,
+#1d4ed8);
+
+color:white;
+
+font-size:17px;
+
+font-weight:800;
+
+cursor:pointer;
+
+transition:.35s;
+
+box-shadow:
+
+0 18px 35px
+rgba(37,99,235,.30);
+
+}
+
+.hero-search-btn:hover{
+
+transform:
+translateY(-5px);
+
+box-shadow:
+
+0 25px 45px
+rgba(37,99,235,.40);
+
+}
+
+.hero-search-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px
+    rgba(37, 99, 235, 0.25);
+}
+
+/* TRUST STRIP */
+.hero-trust-strip {
+  display: grid;
+  grid-template-columns: repeat(
+    4,
+    minmax(0, 1fr)
+  );
+  gap: 18px;
+}
+
+.trust-item{
+
+background:
+rgba(255,255,255,.15);
+
+border:1px solid
+rgba(255,255,255,.18);
+
+backdrop-filter:blur(15px);
+
+border-radius:24px;
+
+padding:28px;
+
+transition:.35s;
+
+}
+
+.trust-item:hover{
+
+transform:translateY(-8px);
+
+background:
+rgba(255,255,255,.22);
+
+}
+
+.trust-item h3 {
+  margin: 0 0 8px;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.trust-item p {
+  margin: 0;
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .flights-grid {
+    grid-template-columns: repeat(
+      3,
+      minmax(0, 1fr)
+    );
+  }
+
+  .hotels-grid {
+    grid-template-columns: repeat(
+      3,
+      minmax(0, 1fr)
+    );
+  }
+
+  .packages-grid {
+    grid-template-columns: repeat(
+      3,
+      minmax(0, 1fr)
+    );
+  }
+
+  .hero-trust-strip {
+    grid-template-columns: repeat(
+      2,
+      minmax(0, 1fr)
+    );
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-booking-section {
+    padding: 120px 5% 50px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .booking-search-box {
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .flights-grid,
+  .hotels-grid,
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-trust-strip {
+    grid-template-columns: 1fr;
+  }
+}
+/* PREMIUM BUTTONS */
+
+.hero-quick-actions{
+
+display:flex;
+
+gap:18px;
+
+margin-top:35px;
+
+}
+
+.hero-quick-btn{
+
+height:60px;
+
+padding:0 34px;
+
+border:none;
+
+border-radius:18px;
+
+background:linear-gradient(
+135deg,
+#2563eb,
+#1d4ed8);
+
+color:white;
+
+font-size:16px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.35s;
+
+box-shadow:
+
+0 18px 40px
+rgba(37,99,235,.35);
+
+}
+
+.hero-quick-btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+.hero-quick-btn.secondary{
+
+background:rgba(255,255,255,.12);
+
+border:1px solid
+rgba(255,255,255,.22);
+
+backdrop-filter:blur(18px);
+
+}
+
+.hero-quick-btn.secondary:hover{
+
+background:white;
+
+color:#2563eb;
+
+}
+/* PREMIUM EFFECT */
+
+.booking-search-box{
+
+animation:
+heroFloat
+5s ease-in-out infinite;
+
+}
+
+@keyframes heroFloat{
+
+0%{
+
+transform:
+translateY(0);
+
+}
+
+50%{
+
+transform:
+translateY(-6px);
+
+}
+
+100%{
+
+transform:
+translateY(0);
+
+}
+
+}

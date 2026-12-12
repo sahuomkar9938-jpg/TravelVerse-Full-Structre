@@ -1,0 +1,1044 @@
+.offers-page {
+  background: linear-gradient(
+    180deg,
+    #f8fbff 0%,
+    #f4f8ff 48%,
+    #f8fbff 100%
+  );
+  min-height: 100vh;
+}
+
+/* =========================
+   HERO
+========================= */
+.offers-hero {
+  position: relative;
+  padding: 42px 6% 80px;
+  background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1800&auto=format&fit=crop")
+    center/cover no-repeat;
+  overflow: hidden;
+}
+
+.offers-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(6, 24, 63, 0.95) 0%,
+      rgba(7, 32, 83, 0.9) 45%,
+      rgba(18, 37, 84, 0.55) 100%
+    ),
+    radial-gradient(
+      circle at top right,
+      rgba(255, 126, 95, 0.2),
+      transparent 35%
+    );
+}
+
+.offers-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1380px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 380px;
+  gap: 32px;
+  align-items: center;
+  min-height: 470px;
+}
+
+.offers-hero-left {
+  color: #fff;
+}
+
+.offers-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 215, 0, 0.12);
+  border: 1px solid rgba(255, 215, 0, 0.25);
+  color: #ffe08a;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  margin-bottom: 20px;
+}
+
+.offers-hero-left h1 {
+  margin: 0 0 18px;
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 800;
+  max-width: 760px;
+}
+
+.offers-hero-left h1 span {
+  color: #ffb02e;
+}
+
+.offers-hero-left p {
+  margin: 0;
+  max-width: 650px;
+  color: #dbeafe;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.offers-search-box {
+  margin-top: 28px;
+  display: flex;
+  max-width: 620px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+}
+
+.offers-search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 16px 18px;
+  border-radius: 14px;
+  font-size: 15px;
+  color: #0f172a;
+  background: transparent;
+}
+
+.offers-search-box button {
+  width: 62px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.offers-search-box button:hover {
+  transform: translateY(-2px);
+}
+
+.hero-features {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.hero-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+}
+
+.hero-feature-item span {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.hero-feature-item strong {
+  display: block;
+  font-size: 14px;
+}
+
+.hero-feature-item p {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: #cbd5e1;
+  line-height: 1.4;
+}
+
+/* Featured Card */
+.offers-hero-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.featured-offer-card {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 28px;
+  padding: 28px;
+  color: #fff;
+  background: linear-gradient(
+    160deg,
+    rgba(255, 125, 95, 0.35),
+    rgba(83, 31, 120, 0.45)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+
+.featured-tag {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.featured-offer-card h3 {
+  margin: 0 0 12px;
+  font-size: 36px;
+  line-height: 1.15;
+}
+
+.featured-offer-card p {
+  margin: 0 0 20px;
+  color: #f8fafc;
+  line-height: 1.8;
+}
+
+.featured-code-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  border: 1px dashed rgba(255, 255, 255, 0.5);
+  border-radius: 18px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.featured-code-box span {
+  display: block;
+  font-size: 12px;
+  color: #dbeafe;
+  margin-bottom: 6px;
+}
+
+.featured-code-box strong {
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.featured-code-box button {
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.featured-code-box button:hover {
+  transform: translateY(-2px);
+}
+
+.featured-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  color: #dbeafe;
+  font-size: 13px;
+}
+
+.featured-footer a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* Floating Animation */
+.floating-card {
+  animation: floatCard 5s ease-in-out infinite;
+}
+
+@keyframes floatCard {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* =========================
+   FILTER STRIP
+========================= */
+.offers-filter-strip {
+  margin-top: -28px;
+  position: relative;
+  z-index: 5;
+  padding: 0 6%;
+}
+
+.offers-container {
+  max-width: 1380px;
+  margin: 0 auto;
+}
+
+.offers-top-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #fff;
+  border-radius: 26px;
+  padding: 18px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+.offers-top-tabs button {
+  border: none;
+  background: transparent;
+  padding: 12px 18px;
+  border-radius: 14px;
+  color: #334155;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.offers-top-tabs button.active {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.offers-chip-row {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.offers-chip-row button {
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #334155;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.offers-chip-row button.active {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.2);
+}
+
+.offers-sort-box {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.offers-sort-box select {
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 14px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* =========================
+   MAIN SECTION
+========================= */
+.offers-main-section {
+  padding: 26px 6% 80px;
+}
+
+.offers-main-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 24px;
+  align-items: start;
+}
+
+.offers-left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.offers-right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.offers-section-card {
+  background: #fff;
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+}
+
+.section-heading {
+  margin-bottom: 24px;
+}
+
+.section-heading h2 {
+  margin: 0 0 8px;
+  font-size: 34px;
+  color: #0f172a;
+}
+
+.section-heading p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+/* =========================
+   BANK OFFER CARDS
+========================= */
+.bank-offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.bank-offer-card {
+  position: relative;
+  background: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 24px;
+  border: 1px solid #edf2f7;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+  transition: transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.bank-offer-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 55px rgba(15, 23, 42, 0.14);
+}
+
+.bank-card-top-wave {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 92px;
+  border-radius: 0 0 50% 50%;
+  opacity: 0.95;
+}
+
+.bank-offer-card.blue .bank-card-top-wave {
+  background: linear-gradient(
+    135deg,
+    #1d4ed8,
+    #60a5fa
+  );
+}
+
+.bank-offer-card.purple .bank-card-top-wave {
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #c084fc
+  );
+}
+
+.bank-offer-card.green .bank-card-top-wave {
+  background: linear-gradient(
+    135deg,
+    #16a34a,
+    #4ade80
+  );
+}
+
+.bank-offer-label {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 22px;
+  backdrop-filter: blur(4px);
+}
+
+.bank-logo-circle {
+  position: relative;
+  z-index: 2;
+  width: 86px;
+  height: 86px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.bank-offer-card h3 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.offer-subtitle {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #475569;
+  line-height: 1.7;
+  min-height: 52px;
+}
+
+.coupon-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border: 2px dashed #cbd5e1;
+  border-radius: 16px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  background: #f8fafc;
+}
+
+.coupon-box span {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1d4ed8;
+  letter-spacing: 0.6px;
+}
+
+.coupon-box button {
+  border: none;
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.bank-offer-card.blue .coupon-box button {
+  background: #2563eb;
+}
+
+.bank-offer-card.purple .coupon-box button {
+  background: #7c3aed;
+}
+
+.bank-offer-card.green .coupon-box button {
+  background: #16a34a;
+}
+
+.coupon-box button:hover {
+  transform: translateY(-2px);
+}
+
+.offer-meta p {
+  margin: 0 0 8px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.offer-meta .valid-text {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.view-details-btn {
+  width: 100%;
+  margin-top: 16px;
+  height: 48px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #0f172a;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.view-details-btn:hover {
+  background: #f8fafc;
+}
+
+.slider-dots {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.slider-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #cbd5e1;
+}
+
+.slider-dots span.active {
+  background: #2563eb;
+}
+
+/* =========================
+   TOP DEALS
+========================= */
+.top-deals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.deal-card {
+  border-radius: 24px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #edf2f7;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+  transition: transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.deal-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 55px rgba(15, 23, 42, 0.14);
+}
+
+.deal-image {
+  position: relative;
+  height: 210px;
+  overflow: hidden;
+}
+
+.deal-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.deal-card:hover .deal-image img {
+  transform: scale(1.06);
+}
+
+.deal-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.deal-tag.blue {
+  background: #2563eb;
+}
+
+.deal-tag.purple {
+  background: #7c3aed;
+}
+
+.deal-tag.green {
+  background: #16a34a;
+}
+
+.deal-content {
+  padding: 22px;
+}
+
+.deal-content h3 {
+  margin: 0 0 12px;
+  font-size: 30px;
+  line-height: 1.2;
+  color: #0f172a;
+}
+
+.deal-content p {
+  margin: 0 0 18px;
+  color: #64748b;
+  line-height: 1.75;
+}
+
+.deal-content button {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* =========================
+   SUBSCRIBE BANNER
+========================= */
+.offers-subscribe-banner {
+  border-radius: 28px;
+  padding: 28px 30px;
+  background: linear-gradient(
+    90deg,
+    #1d4ed8 0%,
+    #6d28d9 100%
+  );
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+  align-items: center;
+  color: #fff;
+  box-shadow: 0 22px 55px rgba(29, 78, 216, 0.18);
+}
+
+.subscribe-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.subscribe-icon {
+  width: 84px;
+  height: 84px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+}
+
+.subscribe-left h3 {
+  margin: 0 0 8px;
+  font-size: 32px;
+}
+
+.subscribe-left p {
+  margin: 0;
+  color: #dbeafe;
+  line-height: 1.8;
+  max-width: 620px;
+}
+
+.subscribe-right {
+  display: flex;
+  gap: 12px;
+  min-width: 360px;
+}
+
+.subscribe-right input {
+  flex: 1;
+  border: none;
+  outline: none;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 14px;
+}
+
+.subscribe-right button {
+  border: none;
+  padding: 0 22px;
+  border-radius: 14px;
+  background: #ff5a5f;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar-card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+}
+
+.sidebar-card h3 {
+  margin: 0 0 10px;
+  font-size: 30px;
+  color: #0f172a;
+}
+
+.sidebar-card p {
+  margin: 0 0 18px;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.saver-card button,
+.benefits-card button {
+  margin-top: 18px;
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.saver-card button {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.countdown-box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.countdown-box div {
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 14px 10px;
+  text-align: center;
+}
+
+.countdown-box strong {
+  display: block;
+  font-size: 28px;
+  color: #0f172a;
+}
+
+.countdown-box span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.benefits-card {
+  background: linear-gradient(
+    180deg,
+    #2a0b68,
+    #1e1b6b
+  );
+  color: #fff;
+}
+
+.benefits-card h3,
+.benefits-card ul,
+.benefits-card li {
+  color: #fff;
+}
+
+.benefits-card ul {
+  padding-left: 18px;
+  margin: 14px 0 0;
+  line-height: 2;
+}
+
+.benefits-card button {
+  background: linear-gradient(
+    135deg,
+    #ff7b54,
+    #ff4d6d
+  );
+  color: #fff;
+}
+
+.howto-card ol {
+  padding-left: 18px;
+  margin: 14px 0 0;
+  color: #334155;
+  line-height: 2;
+}
+
+.howto-card a {
+  display: inline-block;
+  margin-top: 16px;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(26px);
+  animation: fadeInUp 0.7s ease forwards;
+}
+
+.fade-in-up.delay-1 {
+  animation-delay: 0.15s;
+}
+
+.fade-in-up.delay-2 {
+  animation-delay: 0.3s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1280px) {
+  .bank-offers-grid,
+  .top-deals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .offers-main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .offers-right-column {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 992px) {
+  .offers-hero-content {
+    grid-template-columns: 1fr;
+  }
+
+  .offers-hero-right {
+    justify-content: flex-start;
+  }
+
+  .offers-right-column {
+    grid-template-columns: 1fr;
+  }
+
+  .offers-sort-box {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .subscribe-right {
+    min-width: 100%;
+  }
+
+  .offers-subscribe-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .offers-hero {
+    padding: 32px 5% 70px;
+  }
+
+  .offers-filter-strip,
+  .offers-main-section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .offers-hero-left h1 {
+    font-size: 38px;
+  }
+
+  .hero-features {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .offers-top-tabs {
+    gap: 8px;
+  }
+
+  .offers-top-tabs button,
+  .offers-chip-row button {
+    font-size: 13px;
+  }
+
+  .section-heading h2,
+  .sidebar-card h3 {
+    font-size: 26px;
+  }
+
+  .bank-offer-card h3,
+  .deal-content h3 {
+    font-size: 24px;
+  }
+
+  .subscribe-left {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .subscribe-right {
+    flex-direction: column;
+  }
+
+  .subscribe-right button {
+    height: 48px;
+  }
+}
+
+@media (max-width: 540px) {
+  .offers-hero-left h1 {
+    font-size: 32px;
+  }
+
+  .offers-search-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .offers-search-box button {
+    width: 100%;
+    height: 48px;
+  }
+
+  .coupon-box,
+  .featured-code-box,
+  .featured-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .countdown-box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

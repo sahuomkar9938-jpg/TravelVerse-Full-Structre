@@ -1,0 +1,579 @@
+.booking-checkout-page {
+  background: #f6f9ff;
+}
+
+/* HERO */
+.checkout-hero {
+  position: relative;
+  padding: 120px 6% 90px;
+  background: url("https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=1800&auto=format&fit=crop")
+    center/cover no-repeat;
+  overflow: hidden;
+}
+
+.checkout-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(7, 17, 43, 0.9),
+    rgba(15, 45, 98, 0.68)
+  );
+}
+
+.checkout-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 920px;
+  margin: 0 auto;
+  text-align: center;
+  color: white;
+}
+
+.checkout-badge {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.checkout-hero-content h1 {
+  margin: 0 0 16px;
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.checkout-hero-content p {
+  margin: 0 auto;
+  max-width: 760px;
+  color: #dbeafe;
+  line-height: 1.85;
+  font-size: 16px;
+}
+
+/* MAIN */
+.checkout-main {
+  padding: 50px 6% 90px;
+}
+
+.checkout-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.checkout-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 24px;
+  align-items: start;
+}
+
+.checkout-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.checkout-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: sticky;
+  top: 95px;
+}
+
+.checkout-card,
+.checkout-summary-card,
+.checkout-empty-card {
+  background: #fff;
+  border-radius: 28px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  padding: 28px;
+}
+
+/* SECTION HEAD */
+.checkout-section-head {
+  margin-bottom: 20px;
+}
+
+.checkout-section-head.small {
+  margin-bottom: 18px;
+}
+
+.checkout-section-head span {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.checkout-section-head h2 {
+  margin: 0;
+  font-size: 34px;
+  color: #0f172a;
+}
+
+.checkout-section-head.small h2 {
+  font-size: 26px;
+}
+
+/* SELECTED BOOKING */
+.selected-booking-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.selected-booking-image {
+  border-radius: 24px;
+  overflow: hidden;
+  min-height: 240px;
+}
+
+.selected-booking-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.selected-booking-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.selected-booking-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.selected-booking-type,
+.selected-booking-rating {
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.selected-booking-type {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.selected-booking-rating {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.selected-booking-content h3 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  color: #0f172a;
+}
+
+.selected-booking-destination {
+  margin: 0 0 16px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.selected-booking-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.selected-booking-meta span {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.selected-booking-price {
+  margin-top: auto;
+  font-size: 38px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* FORM */
+.traveller-form {
+  width: 100%;
+}
+
+.traveller-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.traveller-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.traveller-field.traveller-full {
+  grid-column: 1 / -1;
+}
+
+.traveller-field label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.traveller-field input,
+.traveller-field select,
+.traveller-field textarea {
+  width: 100%;
+  border: 1px solid #dbe3ef;
+  border-radius: 18px;
+  background: #f8fafc;
+  outline: none;
+  transition: 0.25s ease;
+  font-size: 15px;
+  color: #0f172a;
+}
+
+.traveller-field input,
+.traveller-field select {
+  height: 56px;
+  padding: 0 16px;
+}
+
+.traveller-field textarea {
+  padding: 16px;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.traveller-field input:focus,
+.traveller-field select:focus,
+.traveller-field textarea:focus {
+  border-color: #2563eb;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.08);
+}
+
+.checkout-form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.checkout-back-btn,
+.checkout-continue-btn,
+.checkout-empty-card button {
+  min-width: 180px;
+  height: 52px;
+  border: none;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.checkout-back-btn {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.checkout-continue-btn,
+.checkout-empty-card button {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+}
+
+.checkout-continue-btn:hover,
+.checkout-empty-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 28px rgba(37, 99, 235, 0.22);
+}
+
+/* SUMMARY */
+.checkout-summary-top {
+  margin-bottom: 18px;
+}
+
+.checkout-summary-pill {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.checkout-summary-top h3 {
+  margin: 0;
+  font-size: 28px;
+  color: #0f172a;
+}
+
+.checkout-summary-row,
+.checkout-total-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eef2f7;
+  color: #475569;
+}
+
+.checkout-summary-row strong,
+.checkout-total-row strong {
+  color: #0f172a;
+}
+
+.checkout-summary-row.discount strong {
+  color: #16a34a;
+}
+
+.checkout-total-row {
+  border-bottom: none;
+  padding-top: 18px;
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* COUPON */
+.coupon-box {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.coupon-box input {
+  flex: 1;
+  height: 52px;
+  border: 1px solid #dbe3ef;
+  border-radius: 16px;
+  background: #f8fafc;
+  padding: 0 16px;
+  font-size: 14px;
+  outline: none;
+}
+
+.coupon-box input:focus {
+  border-color: #2563eb;
+  background: white;
+}
+
+.coupon-box button {
+  min-width: 110px;
+  height: 52px;
+  border: none;
+  border-radius: 16px;
+  background: #0f172a;
+  color: white;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.coupon-message {
+  margin: 0 0 16px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.coupon-message.success {
+  color: #16a34a;
+}
+
+.coupon-message.error {
+  color: #dc2626;
+}
+
+.coupon-suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.coupon-suggestion-card {
+  padding: 16px;
+  border-radius: 18px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.coupon-suggestion-card h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #0f172a;
+}
+
+.coupon-suggestion-card p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* TRUST */
+.checkout-trust-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.checkout-trust-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.checkout-trust-item span {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #166534;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+
+.checkout-trust-item p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.8;
+}
+
+/* EMPTY */
+.checkout-empty-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 20px 60px;
+  background: #f6f9ff;
+}
+
+.checkout-empty-card {
+  max-width: 560px;
+  text-align: center;
+}
+
+.checkout-empty-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: #1d4ed8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
+.checkout-empty-card h2 {
+  margin: 0 0 12px;
+  font-size: 36px;
+  color: #0f172a;
+}
+
+.checkout-empty-card p {
+  margin: 0 0 22px;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-right {
+    position: static;
+  }
+}
+
+@media (max-width: 900px) {
+  .checkout-hero {
+    padding: 110px 5% 70px;
+  }
+
+  .checkout-main {
+    padding: 40px 5% 70px;
+  }
+
+  .checkout-hero-content h1 {
+    font-size: 40px;
+  }
+
+  .checkout-section-head h2 {
+    font-size: 28px;
+  }
+
+  .selected-booking-card {
+    grid-template-columns: 1fr;
+  }
+
+  .traveller-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .checkout-card,
+  .checkout-summary-card,
+  .checkout-empty-card {
+    padding: 20px;
+    border-radius: 24px;
+  }
+
+  .checkout-hero-content h1 {
+    font-size: 32px;
+  }
+
+  .selected-booking-content h3 {
+    font-size: 26px;
+  }
+
+  .selected-booking-price {
+    font-size: 30px;
+  }
+
+  .coupon-box {
+    flex-direction: column;
+  }
+
+  .checkout-form-actions {
+    flex-direction: column;
+  }
+
+  .checkout-back-btn,
+  .checkout-continue-btn {
+    width: 100%;
+  }
+}

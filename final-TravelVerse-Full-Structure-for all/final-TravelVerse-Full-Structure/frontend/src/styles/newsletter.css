@@ -1,0 +1,253 @@
+.newsletter-section {
+  padding: 95px 7%;
+  background: linear-gradient(
+    135deg,
+    #0f172a 0%,
+    #1e3a8a 55%,
+    #2563eb 100%
+  );
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter-container {
+  max-width: 1350px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: 32px;
+  align-items: center;
+}
+
+/* LEFT */
+.newsletter-left {
+  color: white;
+}
+
+.newsletter-badge {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid
+    rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.newsletter-left h2 {
+  margin: 0 0 18px;
+  font-size: 46px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.newsletter-left p {
+  margin: 0 0 26px;
+  color: #dbeafe;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 650px;
+}
+
+.newsletter-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.newsletter-feature {
+  padding: 12px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid
+    rgba(255, 255, 255, 0.16);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  backdrop-filter: blur(8px);
+}
+
+/* RIGHT CARD */
+.newsletter-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.newsletter-card {
+  width: 100%;
+  max-width: 470px;
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 30px;
+  padding: 30px;
+  box-shadow: 0 28px 70px
+    rgba(0, 0, 0, 0.18);
+}
+
+.newsletter-card h3 {
+  margin: 0 0 10px;
+  font-size: 30px;
+  color: #0f172a;
+}
+
+.newsletter-card p {
+  margin: 0 0 20px;
+  color: #64748b;
+  line-height: 1.75;
+  font-size: 15px;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.newsletter-form input {
+  height: 56px;
+  border: 1px solid #dbe3ef;
+  border-radius: 16px;
+  padding: 0 16px;
+  font-size: 15px;
+  outline: none;
+  background: #f8fafc;
+  transition: 0.25s ease;
+}
+
+.newsletter-form input:focus {
+  border-color: #2563eb;
+  background: white;
+  box-shadow: 0 0 0 4px
+    rgba(37, 99, 235, 0.08);
+}
+
+.newsletter-form button {
+  height: 56px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.newsletter-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px
+    rgba(37, 99, 235, 0.24);
+}
+
+.newsletter-divider {
+  position: relative;
+  text-align: center;
+  margin: 24px 0;
+}
+
+.newsletter-divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #e2e8f0;
+}
+
+.newsletter-divider span {
+  position: relative;
+  z-index: 1;
+  background: white;
+  padding: 0 14px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.app-download-box h4 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  color: #0f172a;
+}
+
+.app-download-box p {
+  margin: 0 0 18px;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.app-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.store-btn {
+  flex: 1;
+  min-width: 150px;
+  height: 52px;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.store-btn:hover {
+  transform: translateY(-2px);
+  background: #dbeafe;
+}
+
+.newsletter-note {
+  margin-top: 22px;
+  font-size: 13px;
+  color: #64748b;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .newsletter-container {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-right {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .newsletter-section {
+    padding: 75px 5%;
+  }
+
+  .newsletter-left h2 {
+    font-size: 34px;
+  }
+
+  .newsletter-card {
+    padding: 24px;
+  }
+
+  .newsletter-card h3 {
+    font-size: 26px;
+  }
+
+  .app-buttons {
+    flex-direction: column;
+  }
+
+  .store-btn {
+    width: 100%;
+  }
+}
